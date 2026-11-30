@@ -56,7 +56,7 @@ with minimal/no interaction with the battle.net client while still being automat
 |w3             | Warcraft 3: Reforged                                  |
 |wow            | World of Warcraft                                     |
 |wowclassic     | World of Warcraft Classic                             |
-|wowclassicbeta | World of Warcraft Classic Beta                        |
+|wowclassicbeta | World of Warcraft Classic Beta / Forever PTR          |
 |wowclassicera  | World of Warcraft Classic Era                         |
 |wowclassictitan| World of Warcraft Titan Reforged Classic              |
 |wowforever     | World of Warcraft: Forever                            |
